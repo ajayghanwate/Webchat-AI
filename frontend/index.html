@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chatbot Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using a nice font for the clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>RAG Chatbot Generator</h1>
+            <p>Turn any website into an AI Chatbot in seconds.</p>
+        </header>
+
+        <!-- Configuration Section -->
+        <section id="config-section" class="card">
+            <h2>1. Enter Website URL</h2>
+            <div class="input-group">
+                <input type="url" id="url-input" placeholder="https://example.com" required>
+                <button id="build-btn">Build Chatbot</button>
+            </div>
+            <p id="status-msg" class="status"></p>
+        </section>
+
+        <!-- Chat Interface Section (Hidden initially) -->
+        <section id="chat-section" class="card hidden">
+            <h2>2. Chat with the Website</h2>
+            <div id="chat-history" class="chat-box">
+                <!-- Messages will appear here -->
+                <div class="message bot-message">Hello! I'm ready to answer questions about the website you just
+                    provided.</div>
+            </div>
+            <div class="input-group">
+                <input type="text" id="chat-input" placeholder="Ask a question..." disabled>
+                <button id="send-btn" disabled>Send</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
